@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  kavita:
+    image: lscr.io/linuxserver/kavita:latest
+    container_name: kavita
+    restart: always
+    ports:
+      - "5000:5000"
+    environment:
+      - PUID=${PUID:-1000}
+      - PGID=${PGID:-1000}
+      - TZ=${TZ:-Africa/Tripoli}
+    volumes:
+      - /opt/docker/kavita/config:/config
+      - /mnt/storage/books:/data/books

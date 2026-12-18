@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  jellyfin:
+    image: jellyfin/jellyfin:latest
+    container_name: jellyfin
+    user: "${PUID:-1000}:${PGID:-1000}"
+    network_mode: "host"
+    restart: always
+    volumes:
+      - /opt/docker/jellyfin/config:/config
+      - /opt/docker/jellyfin/cache:/cache
+      - /mnt/storage/media:/media:ro
+    environment:
+      - TZ=${TZ:-Africa/Tripoli}

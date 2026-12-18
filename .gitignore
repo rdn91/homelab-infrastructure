@@ -1,0 +1,22 @@
+# Secrets & Environment
+.env
+*.env
+!.env.example
+secrets/
+*.key
+*.pem
+*.crt
+
+# Docker Persistent Data & Volumes
+data/
+volumes/
+config/
+db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
