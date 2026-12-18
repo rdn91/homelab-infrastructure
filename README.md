@@ -102,6 +102,19 @@ All services are deployed via Docker Compose and managed through Portainer:
 
 ---
 
+---
+
+## 📸 Screenshots
+
+### Homepage Dashboard
+![Homepage Dashboard](docs/screenshots/homepage-dashboard.png)
+
+### Portainer Stacks
+![Portainer Stacks](docs/screenshots/portainer-stacks.png)
+
+### Grafana Observability (Node Exporter)
+![Grafana Metrics](docs/screenshots/grafana-metrics.png)
+
 ## 🚀 Quick Start (Deploying a Stack)
 
 ```bash
